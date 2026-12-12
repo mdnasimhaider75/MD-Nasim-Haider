@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohammad Nasim Haider Fahim — Web CV &amp; Portfolio</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <style>
+    :root {
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    }
+    html {
+      scroll-behavior: smooth;
+      font-family: var(--font-sans);
+    }
+    body {
+      font-family: var(--font-sans);
+      background-color: #f8fafc;
+      color: #0f172a;
+      -webkit-font-smoothing: antialiased;
+    }
+    .card-hover {
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 24px -8px rgba(15, 23, 42, 0.1);
+      border-color: #cbd5e1;
+    }
+    .filter-btn.active {
+      background-color: #0f172a;
+      color: #ffffff;
+      border-color: #0f172a;
+    }
+    .modal-backdrop {
+      background-color: rgba(15, 23, 42, 0.55);
+      backdrop-filter: blur(4px);
+    }
+    @media print {
+      body {
+        background-color: #ffffff !important;
+        color: #0f172a !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .print-break-inside-avoid {
+        break-inside: avoid;
+      }
+      .print-shadow-none {
+        box-shadow: none !important;
+      }
+      .print-container {
+        max-width: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+      }
+      .print-hero {
+        background: #0f172a !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .empty-contact-slot {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Sticky Top Action Bar -->
+  <header class="no-print sticky top-0 z-30 bg-white/90 backdrop-blur border-b border-slate-200">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-8 h-8 rounded-lg bg-slate-900 text-white font-semibold text-xs flex items-center justify-center shrink-0 tracking-wide">
+          NF
+        </div>
+        <span class="font-semibold text-sm text-slate-900 truncate">Nasim Haider Fahim</span>
+        <span class="hidden md:inline-flex items-center gap-1.5 text-xs font-medium text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 rounded-full">
+          <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+          Available for Clients
+        </span>
+      </div>
+
+      <nav class="hidden sm:flex items-center gap-5 text-sm font-medium text-slate-600">
+        <a href="#summary" class="hover:text-slate-900 transition-colors">Overview</a>
+        <a href="#portfolio" class="hover:text-slate-900 transition-colors">Portfolio</a>
+        <a href="#skills" class="hover:text-slate-900 transition-colors">Skills</a>
+        <a href="#education" class="hover:text-slate-900 transition-colors">Education</a>
+      </nav>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <button id="open-edit-btn" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-300 bg-white hover:bg-slate-50 text-slate-700 text-xs sm:text-sm font-medium transition-colors">
+          <i data-lucide="sliders-horizontal" class="w-3.5 h-3.5"></i>
+          <span>Edit Contact</span>
+        </button>
+        <button id="print-cv-btn" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 text-white text-xs sm:text-sm font-medium transition-colors">
+          <i data-lucide="printer" class="w-3.5 h-3.5"></i>
+          <span class="hidden sm:inline">Print / PDF</span>
+          <span class="sm:hidden">PDF</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main CV Document -->
+  <main class="print-container flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-10">
+    <article class="bg-white rounded-2xl border border-slate-200 shadow-sm print-shadow-none overflow-hidden">
+
+      <!-- Hero Header -->
+      <section class="print-hero bg-gradient-to-br from-slate-900 via-slate-800 to-indigo-950 text-white px-6 sm:px-10 py-8 sm:py-10">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
+          <div class="flex items-start gap-4 sm:gap-5">
+            <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-white/10 border border-white/20 flex items-center justify-center text-2xl sm:text-3xl font-bold tracking-tight shrink-0">
+              NF
+            </div>
+            <div class="min-w-0">
+              <div class="inline-flex items-center gap-1.5 text-xs font-medium text-emerald-300 bg-emerald-500/15 border border-emerald-400/25 px-2.5 py-0.5 rounded-full mb-2.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+                Open for Freelance &amp; Remote Work
+              </div>
+              <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-white leading-tight">
+                Mohammad Nasim Haider Fahim
+              </h1>
+              <p class="mt-1.5 text-sm sm:text-base text-slate-300 font-medium">
+                Data Entry Specialist &bull; Social Media Content Publisher &bull; AI Video Creator
+              </p>
+              <div class="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs sm:text-sm text-slate-300">
+                <span class="inline-flex items-center gap-1.5">
+                  <i data-lucide="map-pin" class="w-4 h-4 text-indigo-300 shrink-0"></i>
+                  Barishal, Bangladesh (Remote Worldwide)
+                </span>
+                <span class="inline-flex items-center gap-1.5">
+                  <i data-lucide="globe" class="w-4 h-4 text-indigo-300 shrink-0"></i>
+                  English &amp; Bengali
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Action Buttons -->
+          <div class="no-print flex flex-wrap sm:flex-nowrap md:flex-col gap-2 shrink-0">
+            <button id="copy-pitch-btn" type="button" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-indigo-500 hover:bg-indigo-400 text-white text-xs sm:text-sm font-medium transition-colors w-full sm:w-auto">
+              <i data-lucide="copy" class="w-4 h-4"></i>
+              <span>Copy Client Intro</span>
+            </button>
+            <a href="#portfolio" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-white text-xs sm:text-sm font-medium transition-colors w-full sm:w-auto">
+              <i data-lucide="briefcase" class="w-4 h-4"></i>
+              <span>View 5 Live Projects</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Contact Strip -->
+        <div id="contact-strip" class="mt-6 pt-5 border-t border-white/15 flex flex-wrap items-center gap-x-5 gap-y-2.5 text-xs sm:text-sm text-slate-200">
+          <!-- Populated dynamically from contact state -->
+        </div>
+      </section>
+
+      <!-- Content Body -->
+      <div class="px-6 sm:px-10 py-8 space-y-10">
+
+        <!-- Professional Summary & Highlights -->
+        <section id="summary" class="print-break-inside-avoid">
+          <div class="flex items-center gap-2 mb-3">
+            <i data-lucide="user-check" class="w-5 h-5 text-indigo-600"></i>
+            <h2 class="text-lg font-bold text-slate-900 tracking-tight">Professional Summary</h2>
+          </div>
+          <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+            Detail-oriented and dependable digital freelancer specializing in structured <strong class="text-slate-800 font-semibold">web directory data entry</strong>, consistent <strong class="text-slate-800 font-semibold">Facebook page content publishing</strong>, and <strong class="text-slate-800 font-semibold">AI-powered video creation</strong>. Experienced in maintaining accurate US travel and business listings, publishing engaging posts for Bangla music and poetry communities, and producing creative AI videos tailored for social media audiences. Committed to clean formatting, deadline reliability, and clear communication with international and local clients.
+          </p>
+
+          <!-- Key Scope Metrics -->
+          <div class="mt-5 grid grid-cols-2 sm:grid-cols-4 gap-3">
+            <div class="rounded-xl bg-slate-50 border border-slate-200/80 p-3.5">
+              <div class="text-xl font-bold text-slate-900">5</div>
+              <div class="text-xs text-slate-500 mt-0.5">Live Client &amp; Page Projects</div>
+            </div>
+            <div class="rounded-xl bg-slate-50 border border-slate-200/80 p-3.5">
+              <div class="text-xl font-bold text-indigo-600">2</div>
+              <div class="text-xs text-slate-500 mt-0.5">US Web Directories Managed</div>
+            </div>
+            <div class="rounded-xl bg-slate-50 border border-slate-200/80 p-3.5">
+              <div class="text-xl font-bold text-sky-600">2</div>
+              <div class="text-xs text-slate-500 mt-0.5">Active Content FB Pages</div>
+            </div>
+            <div class="rounded-xl bg-slate-50 border border-slate-200/80 p-3.5">
+              <div class="text-xl font-bold text-violet-600">AI Video</div>
+              <div class="text-xs text-slate-500 mt-0.5">Production &amp; FB Publishing</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Work Experience & Live Portfolio -->
+        <section id="portfolio">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-5">
+            <div class="flex items-center gap-2">
+              <i data-lucide="folder-kanban" class="w-5 h-5 text-indigo-600"></i>
+              <h2 class="text-lg font-bold text-slate-900 tracking-tight">Work Experience &amp; Live Portfolio</h2>
+            </div>
+
+            <!-- Interactive Category Filters -->
+            <div id="filter-bar" class="no-print flex flex-wrap items-center gap-1.5" role="tablist" aria-label="Filter projects by category">
+              <button type="button" data-filter="all" class="filter-btn active px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-medium text-slate-700 bg-white hover:bg-slate-50 transition-colors">
+                All (5)
+              </button>
+              <button type="button" data-filter="data-entry" class="filter-btn px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-medium text-slate-700 bg-white hover:bg-slate-50 transition-colors">
+                Data Entry (2)
+              </button>
+              <button type="button" data-filter="social-media" class="filter-btn px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-medium text-slate-700 bg-white hover:bg-slate-50 transition-colors">
+                FB Content (2)
+              </button>
+              <button type="button" data-filter="ai-video" class="filter-btn px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-medium text-slate-700 bg-white hover:bg-slate-50 transition-colors">
+                AI Video (1)
+              </button>
+            </div>
+          </div>
+
+          <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <!-- Project cards rendered by JS -->
+          </div>
+        </section>
+
+        <!-- Core Skills & Services -->
+        <section id="skills" class="print-break-inside-avoid">
+          <div class="flex items-center gap-2 mb-4">
+            <i data-lucide="sparkles" class="w-5 h-5 text-indigo-600"></i>
+            <h2 class="text-lg font-bold text-slate-900 tracking-tight">Core Skills &amp; Client Services</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div class="rounded-xl border border-slate-200 p-5 bg-slate-50/50">
+              <div class="w-9 h-9 rounded-lg bg-indigo-100 text-indigo-700 flex items-center justify-center mb-3">
+                <i data-lucide="database" class="w-4 h-4"></i>
+              </div>
+              <h3 class="font-semibold text-slate-900 text-sm mb-2">Data Entry &amp; Directory Listing</h3>
+              <ul class="space-y-1.5 text-xs sm:text-sm text-slate-600">
+                <li class="flex items-start gap-2"><span class="text-indigo-500 mt-1">&bull;</span><span>Web directory &amp; catalog data entry</span></li>
+                <li class="flex items-start gap-2"><span class="text-indigo-500 mt-1">&bull;</span><span>US tourism &amp; local business records</span></li>
+                <li class="flex items-start gap-2"><span class="text-indigo-500 mt-1">&bull;</span><span>Web research &amp; listing verification</span></li>
+                <li class="flex items-start gap-2"><span class="text-indigo-500 mt-1">&bull;</span><span>Clean formatting &amp; accuracy checks</span></li>
+              </ul>
+            </div>
+
+            <div class="rounded-xl border border-slate-200 p-5 bg-slate-50/50">
+              <div class="w-9 h-9 rounded-lg bg-sky-100 text-sky-700 flex items-center justify-center mb-3">
+                <i data-lucide="share-2" class="w-4 h-4"></i>
+              </div>
+              <h3 class="font-semibold text-slate-900 text-sm mb-2">Social Media Management</h3>
+              <ul class="space-y-1.5 text-xs sm:text-sm text-slate-600">
+                <li class="flex items-start gap-2"><span class="text-sky-500 mt-1">&bull;</span><span>Facebook page posting &amp; scheduling</span></li>
+                <li class="flex items-start gap-2"><span class="text-sky-500 mt-1">&bull;</span><span>Content curation (music &amp; literature)</span></li>
+                <li class="flex items-start gap-2"><span class="text-sky-500 mt-1">&bull;</span><span>Bilingual posts (English &amp; Bengali)</span></li>
+                <li class="flex items-start gap-2"><span class="text-sky-500 mt-1">&bull;</span><span>Consistent audience-ready formatting</span></li>
+              </ul>
+            </div>
+
+            <div class="rounded-xl border border-slate-200 p-5 bg-slate-50/50">
+              <div class="w-9 h-9 rounded-lg bg-violet-100 text-violet-700 flex items-center justify-center mb-3">
+                <i data-lucide="clapperboard" class="w-4 h-4"></i>
+              </div>
+              <h3 class="font-semibold text-slate-900 text-sm mb-2">AI Video Production</h3>
+              <ul class="space-y-1.5 text-xs sm:text-sm text-slate-600">
+                <li class="flex items-start gap-2"><span class="text-violet-500 mt-1">&bull;</span><span>AI-assisted video creation &amp; assembly</span></li>
+                <li class="flex items-start gap-2"><span class="text-violet-500 mt-1">&bull;</span><span>Short-form social video optimization</span></li>
+                <li class="flex items-start gap-2"><span class="text-violet-500 mt-1">&bull;</span><span>End-to-end Facebook video publishing</span></li>
+                <li class="flex items-start gap-2"><span class="text-violet-500 mt-1">&bull;</span><span>Creative visual storytelling</span></li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- Education & Languages -->
+        <section id="education" class="print-break-inside-avoid grid grid-cols-1 md:grid-cols-2 gap-6 pt-2 border-t border-slate-100">
+          <div>
+            <div class="flex items-center gap-2 mb-3">
+              <i data-lucide="graduation-cap" class="w-5 h-5 text-indigo-600"></i>
+              <h2 class="text-lg font-bold text-slate-900 tracking-tight">Education</h2>
+            </div>
+            <div class="rounded-xl border border-slate-200 p-4 bg-white">
+              <div class="flex items-start justify-between gap-2">
+                <div>
+                  <h3 class="font-semibold text-slate-900 text-sm sm:text-base">B.Sc. (Honours) in Soil Science</h3>
+                  <p class="text-xs sm:text-sm text-slate-600 mt-0.5">Govt. Brojomohun (BM) College, Barishal</p>
+                </div>
+                <span class="text-xs font-medium text-indigo-700 bg-indigo-50 border border-indigo-100 px-2.5 py-0.5 rounded-full shrink-0">
+                  3rd Year (Ongoing)
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex items-center gap-2 mb-3">
+              <i data-lucide="languages" class="w-5 h-5 text-indigo-600"></i>
+              <h2 class="text-lg font-bold text-slate-900 tracking-tight">Languages &amp; Work Style</h2>
+            </div>
+            <div class="rounded-xl border border-slate-200 p-4 bg-white space-y-2.5">
+              <div class="flex items-center justify-between text-sm">
+                <span class="font-medium text-slate-800">Bengali</span>
+                <span class="text-xs text-slate-500 bg-slate-100 px-2.5 py-0.5 rounded-full">Native</span>
+              </div>
+              <div class="flex items-center justify-between text-sm">
+                <span class="font-medium text-slate-800">English</span>
+                <span class="text-xs text-slate-500 bg-slate-100 px-2.5 py-0.5 rounded-full">Professional Working</span>
+              </div>
+              <div class="pt-2 border-t border-slate-100 flex flex-wrap gap-1.5">
+                <span class="text-xs text-slate-600 bg-slate-50 border border-slate-200 px-2 py-0.5 rounded-md">Remote Ready</span>
+                <span class="text-xs text-slate-600 bg-slate-50 border border-slate-200 px-2 py-0.5 rounded-md">Detail-Oriented</span>
+                <span class="text-xs text-slate-600 bg-slate-50 border border-slate-200 px-2 py-0.5 rounded-md">On-Time Delivery</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- Footer -->
+      <footer class="bg-slate-50 border-t border-slate-200 px-6 sm:px-10 py-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
+        <span>Mohammad Nasim Haider Fahim &mdash; Web CV &amp; Freelance Portfolio</span>
+        <span class="no-print">Click any project link to verify live work, or use Print / PDF to export.</span>
+      </footer>
+    </article>
+  </main>
+
+  <!-- Project Detail Modal -->
+  <div id="project-modal" class="no-print hidden fixed inset-0 z-50 modal-backdrop flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="bg-white rounded-2xl max-w-lg w-full shadow-xl border border-slate-200 overflow-hidden">
+      <div class="px-6 py-4 border-b border-slate-100 flex items-center justify-between gap-3">
+        <div>
+          <span id="modal-badge" class="inline-flex items-center text-xs font-semibold px-2.5 py-0.5 rounded-full mb-1"></span>
+          <h3 id="modal-title" class="text-lg font-bold text-slate-900"></h3>
+        </div>
+        <button id="close-project-modal" type="button" class="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100 transition-colors" aria-label="Close project details">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div class="px-6 py-5 space-y-4">
+        <div class="text-xs text-slate-500">
+          <span class="font-semibold text-slate-700">Platform Type:</span>
+          <span id="modal-platform"></span>
+        </div>
+        <p id="modal-summary" class="text-sm text-slate-600 leading-relaxed"></p>
+        <div>
+          <h4 class="text-xs font-semibold uppercase tracking-wider text-slate-500 mb-2">Key Contributions</h4>
+          <ul id="modal-bullets" class="space-y-2 text-sm text-slate-700"></ul>
+        </div>
+      </div>
+      <div class="px-6 py-4 bg-slate-50 border-t border-slate-100 flex items-center justify-between gap-3">
+        <button id="copy-project-url-btn" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg border border-slate-300 bg-white hover:bg-slate-100 text-xs font-medium text-slate-700 transition-colors">
+          <i data-lucide="link" class="w-3.5 h-3.5"></i>
+          <span>Copy Link</span>
+        </button>
+        <a id="modal-live-link" href="https://www.touristplaces.info" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-slate-900 hover:bg-slate-800 text-white text-xs sm:text-sm font-medium transition-colors">
+          <span>Visit Live Project</span>
+          <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Edit Contact Info Modal -->
+  <div id="edit-modal" class="no-print hidden fixed inset-0 z-50 modal-backdrop flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="edit-modal-title">
+    <div class="bg-white rounded-2xl max-w-md w-full shadow-xl border border-slate-200 overflow-hidden">
+      <div class="px-6 py-4 border-b border-slate-100 flex items-center justify-between">
+        <h3 id="edit-modal-title" class="text-base font-bold text-slate-900">Customize Your Contact Details</h3>
+        <button id="close-edit-modal" type="button" class="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100 transition-colors" aria-label="Close contact editor">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <form id="contact-form" class="px-6 py-5 space-y-4">
+        <p class="text-xs text-slate-500">Add your email, phone/WhatsApp, or freelance profile link before sharing or printing your CV as PDF.</p>
+        <div>
+          <label for="input-email" class="block text-xs font-semibold text-slate-700 mb-1">Email Address</label>
+          <input id="input-email" type="email" placeholder="e.g., fahim@example.com" class="w-full px-3 py-2 text-sm rounded-lg border border-slate-300 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500">
+        </div>
+        <div>
+          <label for="input-phone" class="block text-xs font-semibold text-slate-700 mb-1">Phone / WhatsApp</label>
+          <input id="input-phone" type="text" placeholder="e.g., +880 1XXX-XXXXXX" class="w-full px-3 py-2 text-sm rounded-lg border border-slate-300 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500">
+        </div>
+        <div>
+          <label for="input-profile" class="block text-xs font-semibold text-slate-700 mb-1">LinkedIn / Fiverr / Portfolio URL (Optional)</label>
+          <input id="input-profile" type="url" placeholder="https://..." class="w-full px-3 py-2 text-sm rounded-lg border border-slate-300 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500">
+        </div>
+        <div class="pt-2 flex items-center justify-end gap-2">
+          <button id="clear-contact-btn" type="button" class="px-3 py-2 rounded-lg text-xs font-medium text-slate-600 hover:bg-slate-100 transition-colors">Clear</button>
+          <button type="submit" class="px-4 py-2 rounded-lg bg-slate-900 hover:bg-slate-800 text-white text-xs sm:text-sm font-medium transition-colors">Save to CV</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="no-print fixed bottom-5 right-5 z-50 pointer-events-none opacity-0 translate-y-2 transition-all duration-200">
+    <div class="bg-slate-900 text-white text-xs sm:text-sm font-medium px-4 py-2.5 rounded-xl shadow-lg flex items-center gap-2">
+      <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400"></i>
+      <span id="toast-message">Copied to clipboard</span>
+    </div>
+  </div>
+
+  <script>
+    const PROJECTS = [
+      {
+        id: 'touristplaces',
+        name: 'TouristPlaces.info',
+        url: 'https://www.touristplaces.info',
+        displayUrl: 'touristplaces.info',
+        category: 'data-entry',
+        categoryLabel: 'Data Entry',
+        role: 'Data Entry Contributor',
+        platformType: 'US Travel & Tourism Directory',
+        badgeClass: 'bg-indigo-50 text-indigo-700 border border-indigo-200',
+        icon: 'map',
+        summary: 'Contributed structured destination entries for a US travel directory cataloging tourist attractions across cities and states.',
+        bullets: [
+          'Entered and organized US tourist attraction listings accurately by attraction name, city, and state.',
+          'Verified destination details and maintained consistent formatting across directory entries.',
+          'Followed structured data entry guidelines to keep listings clean and searchable for visitors.'
+        ]
+      },
+      {
+        id: 'find-around',
+        name: 'Find-Around.com',
+        url: 'https://www.find-around.com',
+        displayUrl: 'find-around.com',
+        category: 'data-entry',
+        categoryLabel: 'Data Entry',
+        role: 'Data Entry Contributor',
+        platformType: 'US Local Business & Hospitality Directory',
+        badgeClass: 'bg-indigo-50 text-indigo-700 border border-indigo-200',
+        icon: 'building-2',
+        summary: 'Managed structured business data entry for a US directory covering hotels, restaurants, and local services.',
+        bullets: [
+          'Entered business profiles including names, street addresses, phone numbers, and city locations.',
+          'Checked record completeness and formatting consistency across multi-city business listings.',
+          'Maintained high attention to detail while handling large volumes of directory entries.'
+        ]
+      },
+      {
+        id: 'gaanerpata',
+        name: 'Gaaner Pata (Facebook)',
+        url: 'https://www.facebook.com/gaanerpata',
+        displayUrl: 'facebook.com/gaanerpata',
+        category: 'social-media',
+        categoryLabel: 'FB Content',
+        role: 'Facebook Content Publisher',
+        platformType: 'Bangla Music & Song Lyrics Facebook Page',
+        badgeClass: 'bg-sky-50 text-sky-700 border border-sky-200',
+        icon: 'music',
+        summary: 'Handled regular Facebook content publishing for a dedicated Bangla song lyrics and music community page.',
+        bullets: [
+          'Prepared, formatted, and published regular Facebook posts tailored to Bangla music enthusiasts.',
+          'Ensured accurate Bengali text presentation and clean layout for better readability on mobile feeds.',
+          'Supported consistent page activity to keep followers engaged with music and lyrics content.'
+        ]
+      },
+      {
+        id: 'banglakobita',
+        name: 'Bangla Kobita Web (Facebook)',
+        url: 'https://www.facebook.com/BanglaKobitaWeb',
+        displayUrl: 'facebook.com/BanglaKobitaWeb',
+        category: 'social-media',
+        categoryLabel: 'FB Content',
+        role: 'Facebook Content Publisher',
+        platformType: 'Bangla Poetry & Literature Facebook Page',
+        badgeClass: 'bg-sky-50 text-sky-700 border border-sky-200',
+        icon: 'book-open',
+        summary: 'Published literary and poetry posts on Facebook for a Bangla literature and poetry audience.',
+        bullets: [
+          'Formatted and published poetry and literature posts with careful attention to Bengali typography.',
+          'Maintained a steady, reliable posting workflow aligned with the page tone and audience.',
+          'Crafted clean, shareable Facebook posts designed for literature readers.'
+        ]
+      },
+      {
+        id: 'animorat',
+        name: 'Animorat (Facebook)',
+        url: 'https://www.facebook.com/animorat/',
+        displayUrl: 'facebook.com/animorat',
+        category: 'ai-video',
+        categoryLabel: 'AI Video',
+        role: 'AI Video Creator & Publisher',
+        platformType: 'AI Video & Creative Content Facebook Page',
+        badgeClass: 'bg-violet-50 text-violet-700 border border-violet-200',
+        icon: 'clapperboard',
+        summary: 'Produced original AI-generated videos and published them directly to Facebook for social media audiences.',
+        bullets: [
+          'Created engaging AI-powered videos using modern generative video tools and workflows.',
+          'Prepared social-ready video posts optimized for Facebook feed playback and viewer retention.',
+          'Managed end-to-end production from video creation to publishing on the page.'
+        ]
+      }
+    ];
+
+    const STORAGE_KEY = 'fahim_web_cv_contact_v1';
+    let currentFilter = 'all';
+    let activeProject = null;
+    let toastTimer = null;
+
+    let contactState = {
+      email: '',
+      phone: '',
+      profile: ''
+    };
+
+    function loadContactState() {
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) {
+          const parsed = JSON.parse(saved);
+          contactState = {
+            email: typeof parsed.email === 'string' ? parsed.email : '',
+            phone: typeof parsed.phone === 'string' ? parsed.phone : '',
+            profile: typeof parsed.profile === 'string' ? parsed.profile : ''
+          };
+        }
+      } catch (e) {
+        // Ignore storage errors in restricted environments
+      }
+    }
+
+    function saveContactState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(contactState));
+      } catch (e) {
+        // Ignore storage errors in restricted environments
+      }
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const msg = document.getElementById('toast-message');
+      msg.textContent = message;
+      toast.classList.remove('opacity-0', 'translate-y-2');
+      toast.classList.add('opacity-100', 'translate-y-0');
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('opacity-0', 'translate-y-2');
+        toast.classList.remove('opacity-100', 'translate-y-0');
+      }, 2400);
+    }
+
+    function copyText(text, successMsg) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => {
+          showToast(successMsg);
+        }).catch(() => fallbackCopy(text, successMsg));
+      } else {
+        fallbackCopy(text, successMsg);
+      }
+    }
+
+    function fallbackCopy(text, successMsg) {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.setAttribute('readonly', '');
+      textarea.style.position = 'fixed';
+      textarea.style.left = '-9999px';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        showToast(successMsg);
+      } catch (e) {
+        showToast('Could not copy automatically');
+      }
+      document.body.removeChild(textarea);
+    }
+
+    function renderContactStrip() {
+      const strip = document.getElementById('contact-strip');
+      const items = [];
+
+      if (contactState.email) {
+        items.push(`
+          <a href="mailto:${escapeHtml(contactState.email)}" class="inline-flex items-center gap-1.5 hover:text-white transition-colors">
+            <i data-lucide="mail" class="w-4 h-4 text-indigo-300"></i>
+            <span>${escapeHtml(contactState.email)}</span>
+          </a>
+        `);
+      } else {
+        items.push(`
+          <button type="button" data-open-edit="true" class="empty-contact-slot no-print inline-flex items-center gap-1.5 text-slate-300 hover:text-white border border-dashed border-white/25 px-2.5 py-1 rounded-lg transition-colors">
+            <i data-lucide="mail-plus" class="w-3.5 h-3.5 text-indigo-300"></i>
+            <span>Add Email</span>
+          </button>
+        `);
+      }
+
+      if (contactState.phone) {
+        items.push(`
+          <span class="inline-flex items-center gap-1.5">
+            <i data-lucide="phone" class="w-4 h-4 text-indigo-300"></i>
+            <span>${escapeHtml(contactState.phone)}</span>
+          </span>
+        `);
+      } else {
+        items.push(`
+          <button type="button" data-open-edit="true" class="empty-contact-slot no-print inline-flex items-center gap-1.5 text-slate-300 hover:text-white border border-dashed border-white/25 px-2.5 py-1 rounded-lg transition-colors">
+            <i data-lucide="phone-call" class="w-3.5 h-3.5 text-indigo-300"></i>
+            <span>Add Phone / WhatsApp</span>
+          </button>
+        `);
+      }
+
+      if (contactState.profile) {
+        items.push(`
+          <a href="${escapeHtml(contactState.profile)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 hover:text-white transition-colors">
+            <i data-lucide="link-2" class="w-4 h-4 text-indigo-300"></i>
+            <span class="underline decoration-white/30 underline-offset-2">Profile Link</span>
+          </a>
+        `);
+      }
+
+      strip.innerHTML = items.join('');
+      strip.querySelectorAll('[data-open-edit]').forEach(btn => {
+        btn.addEventListener('click', openEditModal);
+      });
+      if (window.lucide) window.lucide.createIcons();
+    }
+
+    function renderProjects() {
+      const grid = document.getElementById('projects-grid');
+      const filtered = currentFilter === 'all'
+        ? PROJECTS
+        : PROJECTS.filter(p => p.category === currentFilter);
+
+      grid.innerHTML = filtered.map(project => `
+        <div class="card-hover print-break-inside-avoid rounded-xl border border-slate-200 bg-white p-5 flex flex-col justify-between gap-4">
+          <div>
+            <div class="flex items-start justify-between gap-3 mb-2.5">
+              <div class="flex items-center gap-2.5 min-w-0">
+                <div class="w-9 h-9 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center shrink-0">
+                  <i data-lucide="${project.icon}" class="w-4 h-4"></i>
+                </div>
+                <div class="min-w-0">
+                  <h3 class="font-bold text-slate-900 text-sm sm:text-base truncate">${escapeHtml(project.name)}</h3>
+                  <p class="text-xs text-slate-500 font-medium">${escapeHtml(project.role)}</p>
+                </div>
+              </div>
+              <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full shrink-0 ${project.badgeClass}">
+                ${escapeHtml(project.categoryLabel)}
+              </span>
+            </div>
+
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-3">
+              ${escapeHtml(project.summary)}
+            </p>
+
+            <ul class="space-y-1.5 text-xs text-slate-600">
+              ${project.bullets.slice(0, 2).map(b => `
+                <li class="flex items-start gap-2">
+                  <i data-lucide="check" class="w-3.5 h-3.5 text-emerald-600 shrink-0 mt-0.5"></i>
+                  <span>${escapeHtml(b)}</span>
+                </li>
+              `).join('')}
+            </ul>
+          </div>
+
+          <div class="pt-3 border-t border-slate-100 flex items-center justify-between gap-2">
+            <a href="${escapeHtml(project.url)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-indigo-600 hover:text-indigo-800 transition-colors truncate">
+              <i data-lucide="external-link" class="w-3.5 h-3.5 shrink-0"></i>
+              <span class="truncate">${escapeHtml(project.displayUrl)}</span>
+            </a>
+            <button type="button" data-project-id="${project.id}" class="no-print text-xs font-medium text-slate-600 hover:text-slate-900 bg-slate-100 hover:bg-slate-200/80 px-2.5 py-1 rounded-md transition-colors shrink-0">
+              Details
+            </button>
+          </div>
+        </div>
+      `).join('');
+
+      grid.querySelectorAll('[data-project-id]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const id = btn.getAttribute('data-project-id');
+          const found = PROJECTS.find(p => p.id === id);
+          if (found) openProjectModal(found);
+        });
+      });
+
+      if (window.lucide) window.lucide.createIcons();
+    }
+
+    function openProjectModal(project) {
+      activeProject = project;
+      const modal = document.getElementById('project-modal');
+      const badge = document.getElementById('modal-badge');
+      badge.className = 'inline-flex items-center text-xs font-semibold px-2.5 py-0.5 rounded-full mb-1 ' + project.badgeClass;
+      badge.textContent = project.categoryLabel;
+      document.getElementById('modal-title').textContent = project.name;
+      document.getElementById('modal-platform').textContent = project.platformType;
+      document.getElementById('modal-summary').textContent = project.summary;
+      document.getElementById('modal-live-link').href = project.url;
+
+      const ul = document.getElementById('modal-bullets');
+      ul.innerHTML = project.bullets.map(b => `
+        <li class="flex items-start gap-2">
+          <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i>
+          <span>${escapeHtml(b)}</span>
+        </li>
+      `).join('');
+
+      modal.classList.remove('hidden');
+      if (window.lucide) window.lucide.createIcons();
+    }
+
+    function closeProjectModal() {
+      document.getElementById('project-modal').classList.add('hidden');
+      activeProject = null;
+    }
+
+    function openEditModal() {
+      document.getElementById('input-email').value = contactState.email;
+      document.getElementById('input-phone').value = contactState.phone;
+      document.getElementById('input-profile').value = contactState.profile;
+      document.getElementById('edit-modal').classList.remove('hidden');
+    }
+
+    function closeEditModal() {
+      document.getElementById('edit-modal').classList.add('hidden');
+    }
+
+    function buildClientPitch() {
+      const contactLines = [];
+      if (contactState.email) contactLines.push(`Email: ${contactState.email}`);
+      if (contactState.phone) contactLines.push(`Phone/WhatsApp: ${contactState.phone}`);
+      if (contactState.profile) contactLines.push(`Profile: ${contactState.profile}`);
+
+      return [
+        'Hello,',
+        '',
+        'My name is Mohammad Nasim Haider Fahim. I am a reliable Data Entry Specialist, Social Media Content Publisher, and AI Video Creator based in Bangladesh (available for remote work).',
+        '',
+        'Here are live examples of my work:',
+        '- Data Entry (US Travel Directory): https://www.touristplaces.info',
+        '- Data Entry (US Business Directory): https://www.find-around.com',
+        '- Facebook Content Publishing: https://www.facebook.com/gaanerpata',
+        '- Facebook Content Publishing: https://www.facebook.com/BanglaKobitaWeb',
+        '- AI Video Creation & Facebook Publishing: https://www.facebook.com/animorat/',
+        '',
+        'I would be glad to support your project with accurate, consistent, and on-time delivery.',
+        contactLines.length ? '\n' + contactLines.join('\n') : '',
+        '',
+        'Best regards,',
+        'Mohammad Nasim Haider Fahim'
+      ].filter((line, idx, arr) => !(line === '' && arr[idx - 1] === '')).join('\n');
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      loadContactState();
+      renderContactStrip();
+      renderProjects();
+
+      // Filter buttons
+      document.querySelectorAll('#filter-bar .filter-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          currentFilter = btn.getAttribute('data-filter');
+          document.querySelectorAll('#filter-bar .filter-btn').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          renderProjects();
+        });
+      });
+
+      // Print / PDF
+      document.getElementById('print-cv-btn').addEventListener('click', () => {
+        window.print();
+      });
+
+      // Copy Client Pitch
+      document.getElementById('copy-pitch-btn').addEventListener('click', () => {
+        copyText(buildClientPitch(), 'Client intro & portfolio links copied');
+      });
+
+      // Project modal events
+      document.getElementById('close-project-modal').addEventListener('click', closeProjectModal);
+      document.getElementById('project-modal').addEventListener('click', (e) => {
+        if (e.target.id === 'project-modal') closeProjectModal();
+      });
+      document.getElementById('copy-project-url-btn').addEventListener('click', () => {
+        if (activeProject) {
+          copyText(activeProject.url, 'Project link copied');
+        }
+      });
+
+      // Edit contact modal events
+      document.getElementById('open-edit-btn').addEventListener('click', openEditModal);
+      document.getElementById('close-edit-modal').addEventListener('click', closeEditModal);
+      document.getElementById('edit-modal').addEventListener('click', (e) => {
+        if (e.target.id === 'edit-modal') closeEditModal();
+      });
+
+      document.getElementById('contact-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        contactState.email = document.getElementById('input-email').value.trim();
+        contactState.phone = document.getElementById('input-phone').value.trim();
+        contactState.profile = document.getElementById('input-profile').value.trim();
+        saveContactState();
+        renderContactStrip();
+        closeEditModal();
+        showToast('Contact details updated');
+      });
+
+      document.getElementById('clear-contact-btn').addEventListener('click', () => {
+        contactState = { email: '', phone: '', profile: '' };
+        saveContactState();
+        renderContactStrip();
+        closeEditModal();
+        showToast('Contact details cleared');
+      });
+
+      // Escape key closes modals
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          closeProjectModal();
+          closeEditModal();
+        }
+      });
+
+      if (window.lucide) window.lucide.createIcons();
+    });
+  </script>
+</body>
+</html>
